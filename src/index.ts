@@ -7,6 +7,7 @@ import { registerInteractiveEcho } from "./tools/interactive-echo.js";
 import { registerSummarize } from "./tools/summarize.js";
 import { registerSummarizeFile } from "./tools/summarize-file.js";
 import { registerTree } from "./tools/tree.js";
+import { registerCloudWatch } from "./tools/cloudwatch.js";
 
 const server = new McpServer({
   name: "mcp-example-server",
@@ -19,6 +20,7 @@ registerInteractiveEcho(server);
 registerSummarize(server);
 registerSummarizeFile(server);
 registerTree(server);
+registerCloudWatch(server);
 
 
 const main = async () => {
